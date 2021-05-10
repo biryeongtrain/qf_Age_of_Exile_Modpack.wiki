@@ -1,0 +1,1 @@
+Game Changer Talents 태그 특성 서술
