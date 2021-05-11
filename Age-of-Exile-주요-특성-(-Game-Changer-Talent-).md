@@ -1,7 +1,16 @@
-Age of Exile의 특성 중 Game Changer 특성에 대해 설명.
+|목차 <br><br> [1.](#i1) 개요 <br> [2.](#i2) 특성<br>|
+|:--------|
 
-무조건적인 능력치의 증가가 아닌 일정 패널티가 따라오는 특성. 
 
+### 1. 개요
+***
+
+##### Age of Exile의 특성 중 Game Changer 특성에 대해 설명.
+
+##### 무조건적인 능력치의 증가가 아닌 일정 패널티가 따라오는 특성.
+<br>
+
+### 2. 특성
 ***
 
 |  <center>특성</center> |  <center>설명</center> |  <center>비고</center> |
