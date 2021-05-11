@@ -230,4 +230,5 @@
 
 
 
- MC Origin mod 모드 원문 위키를 기반으로 작성하였음을 적습니다. (https://origins.readthedocs.io/en/latest/)
+MC Origin mod의 모드 원문 위키를 기반으로 작성하였음을 적습니다.   
+#[MC Origin mod](https://origins.readthedocs.io/en/latest/)
