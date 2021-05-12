@@ -12,7 +12,7 @@ Age of Exile의 장비에 관련된 블록들.
 
 ## [2.](#i2) 장비 개조기
 ***
-!https://imgur.com/l1vMmLz
+![](https://imgur.com/l1vMmLz)
 
 ## [3.](#i3) 장비 수리기
 ***
