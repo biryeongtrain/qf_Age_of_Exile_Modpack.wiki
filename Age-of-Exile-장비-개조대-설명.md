@@ -12,11 +12,16 @@ Age of Exile의 장비에 관련된 블록들.
 
 ## [2.](#i2) 장비 개조기
 ***
+![](https://media.discordapp.net/attachments/710415802121191495/764123280998924318/unknown.png)
 
 ## [3.](#i3) 장비 수리기
 ***
+![](https://media.discordapp.net/attachments/710415802121191495/764122174251335690/unknown.png)
+
 ## [4.](#i4) 장비 분해기
 ***
 ![](https://media.discordapp.net/attachments/710415802121191495/764066999981965322/unknown.png)
+
 ## [5.](#i5) 장비 부여대
 ***
+![](https://media.discordapp.net/attachments/710415802121191495/764125575237075044/unknown.png)
