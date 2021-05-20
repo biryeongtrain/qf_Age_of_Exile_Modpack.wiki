@@ -22,7 +22,7 @@ Currency를 통해 장비의 등급, 능력치, 접사를 바꿀 수 있습니�
 
 레드스톤, 철, 금, 에메랄드, 다이아몬드로 장비를 수리할 수 있습니다.
 
-## [4.](#i4) 장비 분해기 ( salvage Station )
+## [4.](#i4) 장비 분해기 ( Salvage Station )
 ***
 ![](https://media.discordapp.net/attachments/710415802121191495/764066999981965322/unknown.png)
 
@@ -50,5 +50,5 @@ Currency를 통해 장비의 등급, 능력치, 접사를 바꿀 수 있습니�
 
 스크롤에 마법을 부여하여, 사용시 지속시간 동안 특정 능력치가 올라갑니다.
 
-## [9.](#i9) 약품 제작소 ( alchemy Station )
+## [9.](#i9) 약품 제작소 ( Alchemy Station )
 ***
