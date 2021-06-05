@@ -42,6 +42,7 @@
 
 + 난생
   + 닭은 아침에 잠에서 깰 때 알을 낳습니다.
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 
 + 맑은 공기
   + 닭은 맑은 공기로 숨을 쉬기 위해 Y 86 이상의 고도에서만 잠을 잘 수 있습니다.
